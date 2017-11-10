@@ -25,3 +25,5 @@ _> Block quote test #1_
 [[Secondary Page|Secondary Page]]
 
 [[Third Page|Third Page]]
+
+[Google](http://google.ca/))
