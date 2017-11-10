@@ -24,4 +24,4 @@ _> Block quote test #1_
 
 [Move to Secondary Page](github/benpratt7/test)
 
-[Move to Third Page](github/benpratt7/test)
+Move to Third Page
