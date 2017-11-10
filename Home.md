@@ -23,3 +23,5 @@ My first list:
 _> Block quote test #1_
 
 [[Secondary Page|Secondary Page]]
+
+[[Third Page|Third Page]]
